@@ -2,6 +2,8 @@
 
 A small merge queue that moves trunk only to a commit it has verified.
 
+Write-up: [A merge queue that only fast-forwards trunk to a commit it verified](https://unlicensedthought.com/writing/a-merge-queue-that-only-ships-what-it-verified/)
+
 ## The problem
 
 A merge queue that rebases a change, runs the tests, and then merges "the change" has a gap.
