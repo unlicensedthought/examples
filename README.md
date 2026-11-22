@@ -1,8 +1,10 @@
 # decisions-dag-check
 
-A small Go CLI that checks a graph of decisions against an append-only ledger. Standard library only.
+Decisions pile up over months: some replace earlier ones, some conflict, and someone later edits an old decision's wording until the record of what was really decided is gone. This small Go CLI checks a graph of decisions against an append-only ledger and fails when they disagree. Standard library only.
 
 It is a port of a Python checker. The Go version reproduces the Python output byte for byte, and the test suite proves it by replaying recorded output files.
+
+Write-up: [Porting a Python gate to Go with golden files, and why append-only ledgers merge cleanly](https://unlicensedthought.com/writing/porting-a-python-gate-to-go-with-golden-files/)
 
 ## The problem
 
