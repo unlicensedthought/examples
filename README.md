@@ -10,6 +10,8 @@ response so a reader can see when the setting did nothing.
 
 No dependencies. Rust 2021 edition.
 
+Write-up: [Temperature silently does nothing on reasoning models, and the API will not tell you](https://unlicensedthought.com/writing/temperature-does-nothing-on-reasoning-models/)
+
 ## The four classes
 
 | class | meaning | the plan |
