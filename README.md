@@ -2,6 +2,8 @@
 
 A Cloudflare Worker that turns a small JSON config into a hardened Cloudflare Access app, idempotently, and audits the whole account for apps that let in more people than they should.
 
+Write-up: [80 Access apps and one wildcard](https://unlicensedthought.com/writing/80-access-apps-and-one-wildcard/)
+
 ## The problem
 
 Cloudflare Access apps built by hand in the dashboard drift. Someone adds an `email_domain` rule to one app, copies the app, copies it again, and a while later you have dozens of apps sharing a domain wildcard plus a pile of stray emails. Nobody can say who can reach what.
