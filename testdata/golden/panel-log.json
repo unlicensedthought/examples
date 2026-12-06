@@ -1,0 +1,57 @@
+{
+ "log": [
+  [
+   "err",
+   "[rubric-judge:j1] uid=u0: flagger found 1 claim(s), capping D1 5→2"
+  ],
+  [
+   "err",
+   "[rubric-judge:j1] P0 FAIL uid=u0 tier=T1 dim=D1"
+  ],
+  [
+   "err",
+   "[rubric-judge:j1] P0 FAIL uid=u2 tier=T3 dim=D1"
+  ],
+  [
+   "err",
+   "[rubric-judge:j1] uid=u3: flagger found 1 claim(s), capping D1 3→2"
+  ],
+  [
+   "err",
+   "[rubric-judge:j1] P0 FAIL uid=u3 tier=revoice dim=D1"
+  ],
+  [
+   "err",
+   "[rubric-judge:j1] P0 FAIL uid=u6 tier=T2 dim=D1"
+  ],
+  [
+   "err",
+   "[rubric-judge:j1] primary judge null/invalid response"
+  ],
+  [
+   "err",
+   "[rubric-judge] KAPPA GATE FAIL — Cohen's kappa=-0.111 < 0.6 on 8-candidate slice. Absolute scores LOW-CONFIDENCE. Revise few-shot anchors."
+  ],
+  [
+   "out",
+   "[rubric-judge] Kappa gate OK — kappa=1.000 (n=8)"
+  ]
+ ],
+ "kappa": [
+  {
+   "kappa": -0.1111111111111111,
+   "flagged": true,
+   "n": 8
+  },
+  {
+   "kappa": 1,
+   "flagged": false,
+   "n": 8
+  },
+  {
+   "kappa": null,
+   "flagged": false,
+   "n": 0
+  }
+ ]
+}

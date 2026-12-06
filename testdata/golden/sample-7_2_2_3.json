@@ -1,0 +1,137 @@
+{
+  "seed": 7,
+  "n_books": 2,
+  "n_chapters": 2,
+  "n_segs_per_chapter": 3,
+  "books": [
+    {
+      "book_id": "top-id",
+      "title": "top-id",
+      "total_segments": 40,
+      "total_edges": 4,
+      "units": [
+        {
+          "chapter": "c4",
+          "text": "In passage 39 the keeper walked the cliff path at dusk, counted the boats coming in, and wrote each one into the log by lamplight. The wind turned and the tide began to run hard against the old harbour wall.",
+          "char_len": 207,
+          "edge_set": [
+            {
+              "payoff_segment_id": "Gamma-17",
+              "kind": "setup_payoff",
+              "confidence": 1e-7,
+              "verbatim_anchor": {
+                "setup_quote": "",
+                "payoff_quote": ""
+              }
+            }
+          ]
+        },
+        {
+          "chapter": "c4",
+          "segment_id": "Gamma-37",
+          "text": "In passage 37 the keeper walked the cliff path at dusk, counted the boats coming in, and wrote each one into the log by lamplight. The wind turned and the tide began to run hard against the old harbour wall.",
+          "char_len": 207,
+          "edge_set": []
+        },
+        {
+          "chapter": "c4",
+          "segment_id": "Gamma-32",
+          "text": "In passage 32 the keeper walked the cliff path at dusk, counted the boats coming in, and wrote each one into the log by lamplight. The wind turned and the tide began to run hard against the old harbour wall.",
+          "char_len": 207,
+          "edge_set": []
+        },
+        {
+          "chapter": "c0",
+          "segment_id": "Gamma-6",
+          "text": "In passage 6 the keeper walked the cliff path at dusk, counted the boats coming in, and wrote each one into the log by lamplight. The wind turned and the tide began to run hard against the old harbour wall.",
+          "char_len": 206,
+          "edge_set": []
+        },
+        {
+          "chapter": "c0",
+          "segment_id": "Gamma-4",
+          "text": "In passage 4 the keeper walked the cliff path at dusk, counted the boats coming in, and wrote each one into the log by lamplight. The wind turned and the tide began to run hard against the old harbour wall.",
+          "char_len": 206,
+          "edge_set": []
+        },
+        {
+          "chapter": "c0",
+          "segment_id": "Gamma-1",
+          "text": "In passage 1 the keeper walked the cliff path at dusk, counted the boats coming in, and wrote each one into the log by lamplight. The wind turned and the tide began to run hard against the old harbour wall.",
+          "char_len": 206,
+          "edge_set": [
+            {
+              "setup_segment_id": "Gamma-1",
+              "payoff_segment_id": "Gamma-9",
+              "kind": "foreshadow",
+              "confidence": 0.95,
+              "verbatim_anchor": {
+                "setup_quote": "q1",
+                "payoff_quote": "p1"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "book_id": "id-Beta",
+      "title": "Beta",
+      "total_segments": 56,
+      "total_edges": 4,
+      "units": [
+        {
+          "chapter": "5",
+          "segment_id": "Beta-44",
+          "text": "In passage 44 the keeper walked the cliff path at dusk, counted the boats coming in, and wrote each one into the log by lamplight. The wind turned and the tide began to run hard against the old harbour wall.",
+          "char_len": 207,
+          "edge_set": []
+        },
+        {
+          "chapter": "5",
+          "segment_id": "Beta-42",
+          "text": "In passage 42 the keeper walked the cliff path at dusk, counted the boats coming in, and wrote each one into the log by lamplight. The wind turned and the tide began to run hard against the old harbour wall.",
+          "char_len": 207,
+          "edge_set": []
+        },
+        {
+          "chapter": "5",
+          "segment_id": "Beta-43",
+          "text": "In passage 43 the keeper walked the cliff path at dusk, counted the boats coming in, and wrote each one into the log by lamplight. The wind turned and the tide began to run hard against the old harbour wall.",
+          "char_len": 207,
+          "edge_set": []
+        },
+        {
+          "chapter": "6",
+          "text": "In passage 55 the keeper walked the cliff path at dusk, counted the boats coming in, and wrote each one into the log by lamplight. The wind turned and the tide began to run hard against the old harbour wall. <tag> & “quotes” — café 😀 \t  end.",
+          "char_len": 242,
+          "edge_set": [
+            {
+              "payoff_segment_id": "Beta-17",
+              "kind": "setup_payoff",
+              "confidence": 1e-7,
+              "verbatim_anchor": {
+                "setup_quote": "",
+                "payoff_quote": ""
+              }
+            }
+          ]
+        },
+        {
+          "chapter": "6",
+          "segment_id": "Beta-49",
+          "text": "In passage 49 the keeper walked the cliff path at dusk, counted the boats coming in, and wrote each one into the log by lamplight. The wind turned and the tide began to run hard against the old harbour wall.",
+          "char_len": 207,
+          "edge_set": []
+        },
+        {
+          "chapter": "6",
+          "segment_id": "Beta-52",
+          "text": "In passage 52 the keeper walked the cliff path at dusk, counted the boats coming in, and wrote each one into the log by lamplight. The wind turned and the tide began to run hard against the old harbour wall.",
+          "char_len": 207,
+          "edge_set": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+[{"uid":"u0","tier":"T1","edge_set":[{"b":1,"a":"<&>"}],"original_text":"o0 “x”  ","rewritten_text":"r0"},{"uid":"u1","tier":"T2","edge_set":[{"b":1,"a":"<&>"}],"original_text":"o1 “x”  ","rewritten_text":"r1"},{"uid":"u2","tier":"T3","edge_set":[{"b":1,"a":"<&>"}],"original_text":"o2 “x”  ","rewritten_text":"r2"}]

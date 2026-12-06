@@ -10,12 +10,13 @@ Write-up: [Caching made my rewrite pipeline cost more, and the cheap-model verdi
 
 ## Quick start
 
-Needs Node 20 or newer. No dependencies.
+Needs Go 1.23 or newer. One module dependency, `golang.org/x/text`, for report sort order.
 
 ```bash
-npm run report        # writes a synthetic run to .tmp/ and prints the report
-npm test              # 56 tests, no network
-scripts/verify.sh     # gate: syntax, tests, fixture, report. Last line is the verdict
+go run ./cmd/make-synthetic-run .tmp/synthetic-run   # write a synthetic run
+go run ./cmd/analyze .tmp/synthetic-run              # print the report
+go test ./...                                        # no network once modules are fetched
+scripts/verify.sh                                    # gate: format, tests with every vet check, fixture, report. Last line is the verdict
 ```
 
 The synthetic run is made up. Its costs and scores are not measurements of anything.
@@ -31,7 +32,7 @@ A run directory holds:
 | `scores-*.jsonl` | (uid, judge) | `uid`, `judge`, `dims.{faithfulness,causal_preservation,style_adherence,fluency,conciseness}` |
 
 ```bash
-node src/analyze.mjs path/to/run > report.md
+go run ./cmd/analyze path/to/run > report.md
 ```
 
 `model_version` should start with the backend that served the call, followed by a colon (`vendor:model:...`). A failed call has none.
@@ -45,22 +46,26 @@ node src/analyze.mjs path/to/run > report.md
 - **Pareto.** A cell is on the frontier if no other cell is at least as good on both axes and better on one.
 - **Backend check.** Each judged unit is matched back to the candidate it came from by exact text, so the report can say which backend served it, split quality and cost by backend, and count units a judge scored when that judge's name contains the serving backend (a judge grading its own vendor's output).
 
-`src/rubric-judge-panel.mjs` is a second, stricter scorer: five rubric dimensions with per-tier weights, a pass rule (overall >= 3.5 and every dimension >= 3), a hallucination flagger that caps faithfulness at 2, per-judge z-normalization, and a Cohen's kappa gate on pass/fail agreement. The model call is injected as a function, so it runs against any provider and the tests run with stubs.
+The `rubric` package is a second, stricter scorer: five rubric dimensions with per-tier weights, a pass rule (overall >= 3.5 and every dimension >= 3), a hallucination flagger that caps faithfulness at 2, per-judge z-normalization, and a Cohen's kappa gate on pass/fail agreement. The model call is injected as a function, so it runs against any provider and the tests run with stubs.
 
-`src/select-corpus.mjs` picks a seeded, reproducible sample of books, chapters and segments from a directory of JSON books, drops table-of-contents and title fragments, and prefers segments that carry causal edges.
+`cmd/select-corpus` picks a seeded, reproducible sample of books, chapters and segments from a directory of JSON books, drops table-of-contents and title fragments, and prefers segments that carry causal edges.
+
+```bash
+go run ./cmd/select-corpus <booksDir> [seed] [nBooks] [nChapters] [nSegs] [out.json]
+```
 
 ## Limits
 
 - It does not call any model. You bring the candidates and the scores.
 - Judge scores are LLM scores. Agreement between judges is not agreement with a human reader. There is no human anchor in this repo.
-- The pass/fail kappa gate and the z-normalization live in the rubric panel. `analyze.mjs` reports Pearson r, not kappa.
+- The pass/fail kappa gate and the z-normalization live in the rubric panel. `analyze` reports Pearson r, not kappa.
 - Self-preference is only detected by name matching on the judge id and the backend prefix. If your ids don't line up, the overlap count will be zero for the wrong reason.
 - Small cells give noisy Q. The report prints `judged n` next to every quality figure; read it.
 
 ## Tests
 
 ```bash
-npm test
+go test ./...
 ```
 
-Covers the composite and Pareto math, judge agreement, the backend split, the self-judging count, the rubric scoring rules (weights, hard-fail, z-normalization, kappa), the judge flow with stub models, and seeded corpus selection.
+Covers the composite and Pareto math, judge agreement, the backend split, the self-judging count, the rubric scoring rules (weights, hard-fail, z-normalization, kappa), the judge flow with stub models, and seeded corpus selection. The files under `testdata/golden` were written by the earlier JavaScript implementation; the tests hold the Go code to them byte for byte.
