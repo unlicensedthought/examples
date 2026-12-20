@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "nodes": [
+    {
+      "name": "pmguard-test",
+      "dir": "tools/pmguard",
+      "argv": ["go", "test", "./..."],
+      "tools": ["go"],
+      "timeout_s": 300,
+      "cost_s": 5,
+      "fail_rcs": [1],
+      "inputs": [".checkd/nodes.json", "tools/pmguard", "index.js", "posix.js", "lib", "package.json", "LICENSE-picomatch"]
+    },
+    {
+      "name": "pmguard-vet",
+      "dir": "tools/pmguard",
+      "argv": ["go", "vet", "./..."],
+      "tools": ["go"],
+      "timeout_s": 300,
+      "cost_s": 3,
+      "fail_rcs": [1],
+      "inputs": [".checkd/nodes.json", "tools/pmguard"]
+    }
+  ]
+}
