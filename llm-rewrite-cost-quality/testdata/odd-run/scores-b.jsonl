@@ -1,0 +1,12 @@
+{"uid":"u2","judge":"vendor-a:lens","dims":{"faithfulness":1.5,"causal_preservation":2.5,"style_adherence":3.5,"fluency":4.5,"conciseness":5.5}}
+{"uid":"u2","judge":"zeta","dims":{"faithfulness":0.75,"causal_preservation":1.75,"style_adherence":2.75,"fluency":3.75,"conciseness":4.75}}
+{"uid":"u3","judge":"Vendor-B-judge","dims":{"faithfulness":5,"causal_preservation":"x","style_adherence":null,"fluency":3,"conciseness":2}}
+{"uid":"u3","judge":"vendor-a:lens","dims":{"faithfulness":5.5,"causal_preservation":"x","style_adherence":null,"fluency":3.5,"conciseness":2.5}}
+{"uid":"u3","judge":"zeta","dims":{"faithfulness":4.75,"causal_preservation":"x","style_adherence":null,"fluency":2.75,"conciseness":1.75}}
+{"uid":"u4","judge":"Vendor-B-judge","dims":{}}
+{"uid":"u4","judge":"vendor-a:lens","dims":{}}
+{"uid":"u4","judge":"zeta","dims":{}}
+{"uid":"u5","judge":"Vendor-B-judge","dims":{"faithfulness":3.005,"causal_preservation":3.005,"style_adherence":3.005,"fluency":3.005,"conciseness":3.005}}
+{"uid":"u5","judge":"vendor-a:lens","dims":{"faithfulness":3.505,"causal_preservation":3.505,"style_adherence":3.505,"fluency":3.505,"conciseness":3.505}}
+{"uid":"u5","judge":"zeta","dims":{"faithfulness":2.755,"causal_preservation":2.755,"style_adherence":2.755,"fluency":2.755,"conciseness":2.755}}
+{"uid":"nope","judge":"ghost","dims":{}}

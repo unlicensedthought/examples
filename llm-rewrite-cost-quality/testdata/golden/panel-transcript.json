@@ -1,0 +1,184 @@
+[
+ {
+  "primary": true,
+  "user": "CANDIDATES (3):\n[{\"uid\":\"u0\",\"tier\":\"T1\",\"edge_set\":[{\"b\":1,\"a\":\"<&>\"}],\"original_text\":\"o0 “x”  \",\"rewritten_text\":\"r0\"},{\"uid\":\"u1\",\"tier\":\"T2\",\"edge_set\":[{\"b\":1,\"a\":\"<&>\"}],\"original_text\":\"o1 “x”  \",\"rewritten_text\":\"r1\"},{\"uid\":\"u2\",\"tier\":\"T3\",\"edge_set\":[{\"b\":1,\"a\":\"<&>\"}],\"original_text\":\"o2 “x”  \",\"rewritten_text\":\"r2\"}]",
+  "response": {
+   "candidates": [
+    {
+     "uid": "u0",
+     "scores": {
+      "D1": 5,
+      "D2": 5,
+      "D3": 5,
+      "D4": 5,
+      "D5": 5
+     },
+     "reasoning": {
+      "D1": "<why>"
+     }
+    },
+    {
+     "uid": "u1",
+     "scores": {
+      "D1": 4,
+      "D2": 4,
+      "D3": 2,
+      "D4": 4,
+      "D5": 4
+     },
+     "reasoning": {
+      "D1": "<why>"
+     }
+    },
+    {
+     "uid": "u2",
+     "scores": {
+      "D1": 2,
+      "D2": 2,
+      "D3": 4,
+      "D4": 4,
+      "D5": 4
+     },
+     "reasoning": {
+      "D1": "<why>"
+     }
+    }
+   ]
+  }
+ },
+ {
+  "primary": false,
+  "user": "CANDIDATES (3):\n[{\"uid\":\"u0\",\"tier\":\"T1\",\"edge_set\":[{\"b\":1,\"a\":\"<&>\"}],\"original_text\":\"o0 “x”  \",\"rewritten_text\":\"r0\"},{\"uid\":\"u1\",\"tier\":\"T2\",\"edge_set\":[{\"b\":1,\"a\":\"<&>\"}],\"original_text\":\"o1 “x”  \",\"rewritten_text\":\"r1\"},{\"uid\":\"u2\",\"tier\":\"T3\",\"edge_set\":[{\"b\":1,\"a\":\"<&>\"}],\"original_text\":\"o2 “x”  \",\"rewritten_text\":\"r2\"}]",
+  "response": {
+   "candidates": [
+    {
+     "uid": "u0",
+     "flagged_claims": [
+      "invented <x>"
+     ]
+    },
+    {
+     "uid": "u1",
+     "flagged_claims": []
+    },
+    {
+     "uid": "u2",
+     "flagged_claims": []
+    }
+   ]
+  }
+ },
+ {
+  "primary": true,
+  "user": "CANDIDATES (3):\n[{\"uid\":\"u3\",\"tier\":\"revoice\",\"edge_set\":[{\"b\":1,\"a\":\"<&>\"}],\"original_text\":\"o3 “x”  \",\"rewritten_text\":\"r3\"},{\"uid\":\"u4\",\"tier\":\"weird\",\"edge_set\":[{\"b\":1,\"a\":\"<&>\"}],\"original_text\":\"o4 “x”  \",\"rewritten_text\":\"r4\"},{\"uid\":\"u5\",\"tier\":\"T1\",\"edge_set\":[{\"b\":1,\"a\":\"<&>\"}],\"original_text\":\"o5 “x”  \",\"rewritten_text\":\"r5\"}]",
+  "response": {
+   "candidates": [
+    {
+     "uid": "u3",
+     "scores": {
+      "D1": 3,
+      "D2": 4,
+      "D3": 3,
+      "D4": 4,
+      "D5": 3
+     },
+     "reasoning": {
+      "D1": "<why>"
+     }
+    },
+    {
+     "uid": "u4",
+     "scores": {
+      "D1": 5,
+      "D2": 3,
+      "D3": 3,
+      "D4": 3,
+      "D5": 1
+     },
+     "reasoning": {
+      "D1": "<why>"
+     }
+    },
+    {
+     "uid": "u5",
+     "scores": {
+      "D1": 4,
+      "D2": 5,
+      "D3": 4,
+      "D4": 3
+     },
+     "reasoning": {
+      "D1": "<why>"
+     }
+    }
+   ]
+  }
+ },
+ {
+  "primary": false,
+  "user": "CANDIDATES (3):\n[{\"uid\":\"u3\",\"tier\":\"revoice\",\"edge_set\":[{\"b\":1,\"a\":\"<&>\"}],\"original_text\":\"o3 “x”  \",\"rewritten_text\":\"r3\"},{\"uid\":\"u4\",\"tier\":\"weird\",\"edge_set\":[{\"b\":1,\"a\":\"<&>\"}],\"original_text\":\"o4 “x”  \",\"rewritten_text\":\"r4\"},{\"uid\":\"u5\",\"tier\":\"T1\",\"edge_set\":[{\"b\":1,\"a\":\"<&>\"}],\"original_text\":\"o5 “x”  \",\"rewritten_text\":\"r5\"}]",
+  "response": {
+   "candidates": [
+    {
+     "uid": "u3",
+     "flagged_claims": [
+      "invented <x>"
+     ]
+    },
+    {
+     "uid": "u4",
+     "flagged_claims": []
+    },
+    {
+     "uid": "u5",
+     "flagged_claims": []
+    }
+   ]
+  }
+ },
+ {
+  "primary": true,
+  "user": "CANDIDATES (2):\n[{\"uid\":\"u6\",\"tier\":\"T2\",\"edge_set\":[{\"b\":1,\"a\":\"<&>\"}],\"original_text\":\"o6 “x”  \",\"rewritten_text\":\"r6\"},{\"uid\":\"u7\",\"tier\":\"T3\",\"edge_set\":[{\"b\":1,\"a\":\"<&>\"}],\"original_text\":\"o7 “x”  \",\"rewritten_text\":\"r7\"}]",
+  "response": {
+   "candidates": [
+    {
+     "uid": "u6",
+     "scores": {
+      "D1": 1,
+      "D2": 1,
+      "D3": 1,
+      "D4": 1,
+      "D5": 1
+     },
+     "reasoning": {
+      "D1": "<why>"
+     }
+    },
+    {
+     "uid": "u7"
+    }
+   ]
+  }
+ },
+ {
+  "primary": false,
+  "user": "CANDIDATES (2):\n[{\"uid\":\"u6\",\"tier\":\"T2\",\"edge_set\":[{\"b\":1,\"a\":\"<&>\"}],\"original_text\":\"o6 “x”  \",\"rewritten_text\":\"r6\"},{\"uid\":\"u7\",\"tier\":\"T3\",\"edge_set\":[{\"b\":1,\"a\":\"<&>\"}],\"original_text\":\"o7 “x”  \",\"rewritten_text\":\"r7\"}]",
+  "response": {
+   "candidates": [
+    {
+     "uid": "u6",
+     "flagged_claims": []
+    },
+    {
+     "uid": "u7",
+     "flagged_claims": []
+    }
+   ]
+  }
+ },
+ {
+  "primary": true,
+  "user": "CANDIDATES (1):\n[{\"uid\":\"u8\",\"tier\":\"revoice\",\"edge_set\":[{\"b\":1,\"a\":\"<&>\"}],\"original_text\":\"o8 “x”  \",\"rewritten_text\":\"r8\"}]",
+  "response": null
+ }
+]

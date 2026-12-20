@@ -1,0 +1,9 @@
+{"segment_id":1,"tier":"T2","requested_model":"m-latest","cache_requested":false,"ok":true,"verifier_passes":true,"model_version":"Vendor-B:x","usage":{"inputTokens":100.5,"outputTokens":2.5,"estimatedCostUsd":0.000125},"rewritten_text":"a <b> & é"}
+{"segment_id":1,"tier":"T2","requested_model":"m-latest","cache_requested":true,"ok":true,"verifier_passes":true,"model_version":"vendor-a:x","usage":{"inputTokens":100.5,"outputTokens":2.5,"estimatedCostUsd":0.000375},"rewritten_text":"b"}
+{"segment_id":2,"tier":"T2","requested_model":"M_x","cache_requested":false,"ok":true,"verifier_passes":true,"model_version":"vendor_a:x","usage":{"inputTokens":100.5,"outputTokens":2.5,"estimatedCostUsd":0.000005},"rewritten_text":"c"}
+{"segment_id":2,"tier":"T2","requested_model":"m.x","cache_requested":false,"ok":true,"verifier_passes":true,"model_version":"vendor-a:x","usage":{"inputTokens":100.5,"outputTokens":2.5,"estimatedCostUsd":0.000015},"rewritten_text":"d"}
+{"segment_id":3,"tier":"t2","requested_model":"mx","cache_requested":1,"ok":true,"verifier_passes":true,"model_version":"zeta","usage":{},"rewritten_text":"e"}
+{"segment_id":3,"tier":"T10","requested_model":"m x","cache_requested":0,"ok":true,"verifier_passes":true,"model_version":"Alpha:1","usage":{"inputTokens":100.5,"outputTokens":2.5,"estimatedCostUsd":0.5},"rewritten_text":"f"}
+{"segment_id":4,"tier":"T3","requested_model":"q","cache_requested":false,"ok":false,"verifier_passes":null,"model_version":null,"usage":null,"rewritten_text":null}
+{"segment_id":null,"requested_model":"q","ok":true,"rewritten_text":"g"}
+

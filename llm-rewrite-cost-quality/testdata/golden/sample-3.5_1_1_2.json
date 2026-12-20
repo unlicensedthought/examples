@@ -1,0 +1,30 @@
+{
+  "seed": 3.5,
+  "n_books": 1,
+  "n_chapters": 1,
+  "n_segs_per_chapter": 2,
+  "books": [
+    {
+      "book_id": "id-Beta",
+      "title": "Beta",
+      "total_segments": 56,
+      "total_edges": 4,
+      "units": [
+        {
+          "chapter": "3",
+          "segment_id": "Beta-29",
+          "text": "In passage 29 the keeper walked the cliff path at dusk, counted the boats coming in, and wrote each one into the log by lamplight. The wind turned and the tide began to run hard against the old harbour wall.",
+          "char_len": 207,
+          "edge_set": []
+        },
+        {
+          "chapter": "3",
+          "segment_id": "Beta-31",
+          "text": "In passage 31 the keeper walked the cliff path at dusk, counted the boats coming in, and wrote each one into the log by lamplight. The wind turned and the tide began to run hard against the old harbour wall.",
+          "char_len": 207,
+          "edge_set": []
+        }
+      ]
+    }
+  ]
+}

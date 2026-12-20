@@ -1,0 +1,7 @@
+{"uid":"u0","judge":"Vendor-B-judge","dims":{"faithfulness":4.125,"causal_preservation":4.125,"style_adherence":4.125,"fluency":4.125,"conciseness":4.125}}
+{"uid":"u0","judge":"vendor-a:lens","dims":{"faithfulness":4.625,"causal_preservation":4.625,"style_adherence":4.625,"fluency":4.625,"conciseness":4.625}}
+{"uid":"u0","judge":"zeta","dims":{"faithfulness":3.875,"causal_preservation":3.875,"style_adherence":3.875,"fluency":3.875,"conciseness":3.875}}
+{"uid":"u1","judge":"Vendor-B-judge","dims":{"faithfulness":2.675,"causal_preservation":2.675,"style_adherence":2.675,"fluency":2.675,"conciseness":2.675}}
+{"uid":"u1","judge":"vendor-a:lens","dims":{"faithfulness":3.175,"causal_preservation":3.175,"style_adherence":3.175,"fluency":3.175,"conciseness":3.175}}
+{"uid":"u1","judge":"zeta","dims":{"faithfulness":2.425,"causal_preservation":2.425,"style_adherence":2.425,"fluency":2.425,"conciseness":2.425}}
+{"uid":"u2","judge":"Vendor-B-judge","dims":{"faithfulness":1,"causal_preservation":2,"style_adherence":3,"fluency":4,"conciseness":5}}
