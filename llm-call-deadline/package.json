@@ -3,7 +3,7 @@
   "version": "0.2.0",
   "private": true,
   "description": "A wall-clock deadline for LLM and fetch calls that does not depend on AbortSignal being honored.",
-  "license": "Apache-2.0",
+  "license": "PolyForm-Noncommercial-1.0.0",
   "type": "module",
   "main": "./dist/guarded-call.js",
   "types": "./dist/guarded-call.d.ts",

@@ -3,7 +3,7 @@ name = "stage-eval-gate"
 version = "0.1.0"
 edition = "2021"
 description = "A test that fails the build for any LLM post-stage with no measured verdict, or whose prompt changed since it was measured."
-license = "Apache-2.0"
+license = "PolyForm-Noncommercial-1.0.0"
 publish = false
 
 [dependencies]

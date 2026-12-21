@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Licence changed from Apache-2.0 to PolyForm Noncommercial 1.0.0. Copies published before 2026-12-20 stay under Apache-2.0.
+
 ## 0.1.0 - 2026-11-18
 
 - Admission by reservation: each job declares a class (`light`, `build`, `browser`) and holds that peak for its life; a job is admitted only if every held reservation plus its own fits the host budget.

@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- Licence changed from Apache-2.0 to PolyForm Noncommercial 1.0.0. Copies published before 2026-12-20 stay under Apache-2.0.
+
+## Unreleased
+
 - The evaluation harness is a Go program (`go run ./eval`), replacing `eval/stage_eval.py`. Its output is byte for byte the same.
 - It refuses, with exit 2, fixtures or a registry with missing or duplicate entries, and non-finite rates.
 

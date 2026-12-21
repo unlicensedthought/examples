@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Licence changed from Apache-2.0 to PolyForm Noncommercial 1.0.0. Copies published before 2026-12-20 stay under Apache-2.0.
+
 ## 0.2.0 - 2026-11-25
 
 - `guardedStream(label, { idleMs, totalMs }, body, onChunk?)`: reads a streamed body under a per-chunk idle timer (restarted on every chunk) and a total deadline. Rejects with `GuardedCallTimeoutError`, new phase `"idle"` for a stalled chunk and `"body"` for the total deadline. Like the other guards it rejects without waiting for `reader.cancel()` to do anything.

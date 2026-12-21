@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Licence changed from Apache-2.0 to PolyForm Noncommercial 1.0.0. Copies published before 2026-12-20 stay under Apache-2.0.
+
 ## 0.2.0 - 2026-12-04
 
 - The harness is now Go (1.23 or newer): `cmd/analyze`, `cmd/make-synthetic-run`, `cmd/select-corpus` and the packages `analyze` and `rubric`. The JavaScript sources and `package.json` are removed.

@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Licence changed from Apache-2.0 to PolyForm Noncommercial 1.0.0. Copies published before 2026-12-20 stay under Apache-2.0.
+
 ## 0.1.0 - 2026-11-18
 
 - Example of putting firmware logic behind a port (`BandIO`) so it can be tested on a laptop.

@@ -69,3 +69,9 @@ go test ./...
 ```
 
 Covers the composite and Pareto math, judge agreement, the backend split, the self-judging count, the rubric scoring rules (weights, hard-fail, z-normalization, kappa), the judge flow with stub models, and seeded corpus selection. The files under `testdata/golden` were written by the earlier JavaScript implementation; the tests hold the Go code to them byte for byte.
+
+## Licence
+
+PolyForm Noncommercial 1.0.0, see `LICENSE`. Copyright 2026 Adam Scheurer. Personal, research, teaching, hobby and other noncommercial use is free. Commercial use needs a separate licence; ask through https://unlicensedthought.com.
+
+Copies published before 2026-12-20 were released under Apache-2.0, and those copies stay under it.

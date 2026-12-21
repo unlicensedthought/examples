@@ -135,4 +135,6 @@ learning, priority and head-of-queue blocking, placement, and the simulator's ov
 
 ## License
 
-Apache-2.0. See `LICENSE`.
+PolyForm Noncommercial 1.0.0, see `LICENSE`. Copyright 2026 Adam Scheurer. Personal, research, teaching, hobby and other noncommercial use is free. Commercial use needs a separate licence; ask through https://unlicensedthought.com.
+
+Copies published before 2026-12-20 were released under Apache-2.0, and those copies stay under it.
